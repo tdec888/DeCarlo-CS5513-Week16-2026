@@ -28,13 +28,13 @@ const Tab1: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Tab 1</IonTitle>
+          <IonTitle>Movies</IonTitle>
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
         <IonHeader collapse="condense">
           <IonToolbar>
-            <IonTitle size="large">Tab 1</IonTitle>
+            <IonTitle size="large">Movies</IonTitle>
           </IonToolbar>
         </IonHeader>
 
@@ -47,11 +47,15 @@ const Tab1: React.FC = () => {
                 <IonItem lines="inset" key={index}>
                   <IonLabel>
                     <h4> {item.movie_name} 1</h4>
+
+                    <img src= {item.image_url} alt={item.movie_name} width="5%"/> 
                     <p>
                     <h4> {item.movie_description}</h4>
                     </p>
 
                   </IonLabel>
+
+                  
                 </IonItem>
               ))}
 

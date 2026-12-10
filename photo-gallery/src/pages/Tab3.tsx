@@ -12,7 +12,7 @@ const Tab3: React.FC = () => {
 
   const [dataset, setDataset] = useState([]);
 
-  const dataURL = 'https://dev-de-carlo-cs-5513-week-11.pantheonsite.io/wp-json/twentytwentyone-child/v1/special3'
+  const dataURL = 'https://dev-de-carlo-cs-5513-week-11.pantheonsite.io/wp-json/twentytwentyone-child/v1/special4'
 
   useEffect(() => {
     fetch(dataURL)
@@ -28,30 +28,35 @@ const Tab3: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Tab 3</IonTitle>
+          <IonTitle>Snacks</IonTitle>
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
         <IonHeader collapse="condense">
           <IonToolbar>
-            <IonTitle size="large">Tab 3</IonTitle>
+            <IonTitle size="large">Snacks</IonTitle>
           </IonToolbar>
         </IonHeader>
 
 
         {
           <IonList id="MyList">
-              <IonListHeader>Gifts</IonListHeader>
+              <IonListHeader><h1>Snacks</h1></IonListHeader>
               
               {dataset.map((item, index) => (
                 <IonItem lines="inset" key={index}>
+
                   <IonLabel>
-                    <h4> {item.gift_name} 1</h4>
+                   <div> <h1> {item.snack_name} 1</h1>
+                    <img src= {item.image_url} alt={item.snack_name} width="5%"/> 
+                    </div>
                     <p>
-                    <h4> {item.gift_description}</h4>
+                    {item.description}
                     </p>
 
                   </IonLabel>
+
+                  
                 </IonItem>
               ))}
 

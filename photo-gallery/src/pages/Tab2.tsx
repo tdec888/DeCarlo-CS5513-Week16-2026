@@ -53,7 +53,7 @@ const Tab2: React.FC = () => {
           </IonToolbar>
         </IonHeader>
 
-        //add a grid component
+
         <IonGrid>
           <IonRow>
           {photos.map((photo, index) => (
